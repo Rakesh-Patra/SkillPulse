@@ -5,9 +5,9 @@ variable "region" {
 }
 
 variable "instance_type" {
-  description = "EC2 instance type"
+  description = "EC2 instance type (default: t4g.medium)"
   type        = string
-  default     = "t3.medium"
+  default     = "t4g.medium"
 }
 
 variable "ssh_ingress_cidr" {
